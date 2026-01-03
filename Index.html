@@ -3,90 +3,143 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="HireBengal: Fast job placements in Kolkata. Free for job seekers. Reliable staff for employers in 48-72 hours.">
+    <meta name="description" content="HireBengal: Fast and reliable job placements in Kolkata. Free for job seekers. Trusted staffing partner for employers.">
     <title>HireBengal - Kolkata's Trusted Hiring Partner</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
         .hero-bg { 
-            background-image: url('https://media.istockphoto.com/id/1164386039/photo/howrah-bridge-on-river-ganges-at-kolkata-at-twilight-with-moody-sky.jpg?s=170667a&w=0&k=20&c=pGUF7dNRBf2hLq32vjEiIHlQTpSpPLUQ6gUnyn5rtyg='); 
+            background-image: url('https://officebanao.com/wp-content/uploads/2025/08/design-for-office.webp'); 
             background-size: cover; 
             background-position: center; 
         }
+        .gradient-overlay {
+            background: linear-gradient(to bottom, rgba(30, 58, 138, 0.8), rgba(30, 58, 138, 0.6));
+        }
+        /* Google Translate Styling */
+        #google_translate_element { padding: 10px; }
+        .goog-te-gadget { font-family: inherit; color: white !important; }
+        .goog-te-combo { 
+            padding: 8px 12px; 
+            border-radius: 8px; 
+            border: none; 
+            background: rgba(255,255,255,0.2); 
+            color: white; 
+            font-size: 16px;
+        }
+        .goog-te-combo option { color: black; }
+        .goog-logo-link { display: none !important; }
+        .goog-te-gadget span { display: none; }
     </style>
-</head>
-<body class="bg-gray-50 font-sans">
 
-    <!-- Hero Section with Howrah Bridge Background -->
-    <header class="hero-bg text-white py-20 text-center">
-        <div class="bg-blue-900 bg-opacity-70 py-12 px-4">
-            <h1 class="text-5xl font-bold">HireBengal</h1>
-            <p class="text-2xl mt-4">Fast • Local • Reliable Hiring in Kolkata</p>
-            <a href="https://wa.me/919875598279" class="bg-green-500 text-white px-6 py-3 mt-8 inline-block rounded text-lg">💬 Chat on WhatsApp</a>
+    <!-- Google Translate Widget -->
+    <script type="text/javascript">
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({
+                pageLanguage: 'en',
+                includedLanguages: 'en,hi,bn',
+                layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+                autoDisplay: false
+            }, 'google_translate_element');
+        }
+    </script>
+    <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</head>
+<body class="bg-gray-50 font-sans leading-relaxed">
+
+    <!-- Language Switcher - Top Right -->
+    <div class="fixed top-4 right-4 z-50 bg-blue-800 bg-opacity-80 rounded-lg shadow-lg">
+        <div id="google_translate_element"></div>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="hero-bg text-white py-32 text-center relative">
+        <div class="gradient-overlay absolute inset-0"></div>
+        <div class="relative z-10 px-4">
+            <h1 class="text-5xl md:text-6xl font-bold mb-4">HireBengal</h1>
+            <p class="text-2xl md:text-3xl mb-8">Your Trusted Partner for Fast & Reliable Hiring in Kolkata</p>
+            <a href="https://wa.me/919477186697" class="bg-green-600 hover:bg-green-700 text-white px-8 py-4 rounded-lg text-lg font-semibold shadow-lg transition">💬 Chat on WhatsApp</a>
         </div>
     </header>
 
     <!-- For Employers -->
-    <section class="max-w-5xl mx-auto py-12 px-4">
-        <h2 class="text-3xl font-bold text-center mb-8">For Employers: Get Verified Staff Fast</h2>
-        <p class="text-lg text-center mb-8">Need delivery boys, data entry operators, or office staff? We provide pre-verified candidates in 48-72 hours.</p>
-        <img src="https://media.gettyimages.com/id/1642394553/photo/confident-successful-indian-female-hr-recruitment-manager-holding-resume-in-hands-while.jpg?s=612x612&w=gi&k=20&c=RYH1pFKHsH_ms-DpjZtv9yUxcRmowpIcCXWKCx6ZR9Q=" alt="HR manager reviewing resumes" class="mx-auto rounded-lg shadow-lg mb-8 max-w-full h-auto">
-        <form action="https://formspree.io/f/2906515049294068829" method="POST" class="max-w-lg mx-auto space-y-4 bg-white p-8 shadow-lg rounded-lg">
-            <input type="text" name="company" placeholder="Company Name" class="w-full p-3 border rounded" required>
-            <input type="text" name="name" placeholder="Your Name" class="w-full p-3 border rounded" required>
-            <input type="tel" name="phone" placeholder="Phone Number" class="w-full p-3 border rounded" required>
-            <input type="text" name="roles" placeholder="Roles Needed & Quantity" class="w-full p-3 border rounded" required>
-            <button type="submit" class="w-full bg-blue-600 text-white py-3 rounded font-bold hover:bg-blue-700">Send Request</button>
+    <section class="max-w-6xl mx-auto py-16 px-4">
+        <h2 class="text-4xl font-bold text-center text-gray-800 mb-10">For Employers: Hire Verified Talent Quickly</h2>
+        <p class="text-xl text-center text-gray-600 mb-12 max-w-3xl mx-auto">We provide pre-screened, reliable candidates for delivery, data entry, office roles, and more with fast and efficient placement.</p>
+        
+        <img src="https://img.freepik.com/premium-photo/job-interview-setting-indian-hr-candidate-discussing-career-opportunities_1257902-8137.jpg" alt="Professional HR interview in office" class="mx-auto rounded-xl shadow-2xl mb-12 max-w-full h-auto">
+        
+        <form action="https://formspree.io/f/2906515049294068829" method="POST" class="max-w-2xl mx-auto bg-white p-10 shadow-2xl rounded-xl">
+            <div class="grid md:grid-cols-2 gap-6">
+                <input type="text" name="company" placeholder="Company Name" class="w-full p-4 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-600" required>
+                <input type="text" name="name" placeholder="Your Name" class="w-full p-4 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-600" required>
+            </div>
+            <input type="tel" name="phone" placeholder="Phone Number" class="w-full p-4 mt-6 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-600" required>
+            <input type="text" name="roles" placeholder="Roles Needed & Quantity (e.g., Delivery Boys, Data Entry)" class="w-full p-4 mt-6 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-600" required>
+            <button type="submit" class="w-full mt-8 bg-blue-700 hover:bg-blue-800 text-white py-4 rounded-lg font-bold text-lg shadow transition">Submit Requirement</button>
         </form>
     </section>
 
     <!-- For Job Seekers -->
-    <section class="max-w-5xl mx-auto py-12 px-4 bg-blue-50">
-        <h2 class="text-3xl font-bold text-center mb-8">For Job Seekers: Apply Free Today!</h2>
-        <p class="text-lg text-center mb-8">100% FREE • No fees • Verified companies in Kolkata</p>
-        <img src="https://thumbs.dreamstime.com/b/indian-business-man-using-mobile-phone-reading-news-working-office-indian-young-business-man-company-worker-professional-254675083.jpg" alt="Young professional applying on mobile" class="mx-auto rounded-lg shadow-lg mb-8 max-w-full h-auto">
-        <div class="max-w-3xl mx-auto bg-white shadow-lg rounded-lg overflow-hidden">
-            <iframe data-tally-src="https://tally.so/r/eqQBWe?transparentBackground=1" width="100%" height="800" frameborder="0" title="Job Application Form"></iframe>
+    <section class="max-w-6xl mx-auto py-16 px-4 bg-blue-50 rounded-3xl my-12">
+        <h2 class="text-4xl font-bold text-center text-gray-800 mb-10">For Job Seekers: Apply Now – 100% Free!</h2>
+        <p class="text-xl text-center text-gray-600 mb-12 max-w-3xl mx-auto">No fees ever. Connect directly with verified Kolkata employers for genuine opportunities.</p>
+        
+        <img src="https://thumbs.dreamstime.com/b/young-indian-businessman-working-his-laptop-holding-smartphone-actively-managing-multiple-tasks-communicating-424358193.jpg" alt="Young professional applying for job on laptop" class="mx-auto rounded-xl shadow-2xl mb-12 max-w-full h-auto">
+        
+        <div class="max-w-4xl mx-auto bg-white shadow-2xl rounded-xl overflow-hidden">
+            <iframe data-tally-src="https://tally.so/r/eqQBWe?transparentBackground=1" width="100%" height="900" frameborder="0" title="Job Application Form"></iframe>
             <script async src="https://tally.so/widgets/embed.js"></script>
         </div>
     </section>
 
     <!-- Current Openings -->
-    <section class="max-w-5xl mx-auto py-12 px-4">
-        <h2 class="text-3xl font-bold text-center mb-8">Current Openings</h2>
-        <div class="grid md:grid-cols-3 gap-8">
-            <div class="bg-white p-8 shadow-lg rounded-lg text-center">
-                <h3 class="text-xl font-bold">Delivery Boy</h3>
-                <p class="mt-2">₹12,000 - 18,000/month<br>Multiple locations in Kolkata</p>
+    <section class="max-w-6xl mx-auto py-16 px-4">
+        <h2 class="text-4xl font-bold text-center text-gray-800 mb-12">Current Job Openings</h2>
+        <div class="grid md:grid-cols-3 gap-10">
+            <div class="bg-white p-10 shadow-xl rounded-xl text-center hover:shadow-2xl transition">
+                <h3 class="text-2xl font-bold text-blue-700 mb-4">Delivery Boy</h3>
+                <p class="text-lg text-gray-600">Competitive salary<br>Multiple locations across Kolkata</p>
             </div>
-            <div class="bg-white p-8 shadow-lg rounded-lg text-center">
-                <h3 class="text-xl font-bold">Data Entry Operator</h3>
-                <p class="mt-2">₹10,000 - 15,000/month<br>Office-based</p>
+            <div class="bg-white p-10 shadow-xl rounded-xl text-center hover:shadow-2xl transition">
+                <h3 class="text-2xl font-bold text-blue-700 mb-4">Data Entry Operator</h3>
+                <p class="text-lg text-gray-600">Attractive package<br>Office-based roles</p>
             </div>
-            <div class="bg-white p-8 shadow-lg rounded-lg text-center">
-                <h3 class="text-xl font-bold">Office Assistant</h3>
-                <p class="mt-2">₹15,000 - 20,000/month<br>South Kolkata</p>
+            <div class="bg-white p-10 shadow-xl rounded-xl text-center hover:shadow-2xl transition">
+                <h3 class="text-2xl font-bold text-blue-700 mb-4">Office Assistant</h3>
+                <p class="text-lg text-gray-600">Good compensation<br>South & Central Kolkata</p>
             </div>
         </div>
     </section>
 
     <!-- Why Choose Us -->
-    <section class="max-w-5xl mx-auto py-12 px-4 bg-gray-100">
-        <h2 class="text-3xl font-bold text-center mb-8">Why HireBengal?</h2>
-        <ul class="max-w-2xl mx-auto space-y-4 text-lg">
-            <li class="flex items-center"><span class="text-green-600 mr-3">✅</span> Local Kolkata expertise – Better matches</li>
-            <li class="flex items-center"><span class="text-green-600 mr-3">✅</span> Fast delivery: Staff in 48-72 hours</li>
-            <li class="flex items-center"><span class="text-green-600 mr-3">✅</span> Completely free for job seekers</li>
-            <li class="flex items-center"><span class="text-green-600 mr-3">✅</span> Pre-verified candidates only</li>
+    <section class="max-w-6xl mx-auto py-16 px-4 bg-gradient-to-r from-blue-600 to-blue-800 text-white rounded-3xl">
+        <h2 class="text-4xl font-bold text-center mb-12">Why Choose HireBengal?</h2>
+        <ul class="max-w-3xl mx-auto space-y-6 text-xl">
+            <li class="flex items-center justify-center"><span class="text-3xl mr-4">✅</span> Deep local expertise in Kolkata's job market</li>
+            <li class="flex items-center justify-center"><span class="text-3xl mr-4">✅</span> Fast and efficient candidate placement</li>
+            <li class="flex items-center justify-center"><span class="text-3xl mr-4">✅</span> Completely free for job seekers – no hidden charges</li>
+            <li class="flex items-center justify-center"><span class="text-3xl mr-4">✅</span> Carefully verified candidates for quality and reliability</li>
         </ul>
     </section>
 
-    <!-- Contact Footer -->
-    <footer class="bg-blue-900 text-white py-10 text-center">
-        <p class="text-xl font-bold">Contact Us</p>
-        <p class="mt-4">Phone: +91-98755 98279</p>
-        <p>Email: hirebengal004@gmail.com</p>
-        <p class="mt-2">Service Area: Kolkata, West Bengal</p>
-        <p class="mt-6 text-sm">&copy; 2026 HireBengal. Connecting Bengal's Workforce.</p>
+    <!-- Contact Footer with Instagram Link -->
+    <footer class="bg-gray-900 text-white py-12 text-center mt-16">
+        <p class="text-2xl font-bold mb-6">Get in Touch</p>
+        <p class="text-xl mb-2">Phone: +91 94771 86697</p>
+        <p class="text-xl mb-4">Email: hirebengal004@gmail.com</p>
+        <p class="text-lg mb-6">Service Area: Kolkata, West Bengal</p>
+        
+        <!-- Instagram Link -->
+        <div class="mb-6">
+            <a href="https://www.instagram.com/hire_bengal" target="_blank" class="inline-flex items-center bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 text-white px-6 py-3 rounded-lg font-semibold shadow-lg transition">
+                <svg class="w-6 h-6 mr-2" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44 0 .795.645 1.44 1.441 1.44.796 0 1.441-.645 1.441-1.44 0-.795-.645-1.441-1.441-1.441z"/>
+                </svg>
+                Follow us on Instagram @hire_bengal
+            </a>
+        </div>
+        
+        <p class="mt-8 text-sm">&copy; 2026 HireBengal. Connecting Bengal's Workforce with Opportunity.</p>
     </footer>
 
 </body>
